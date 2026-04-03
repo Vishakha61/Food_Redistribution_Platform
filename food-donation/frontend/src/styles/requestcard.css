@@ -1,0 +1,73 @@
+.req-card {
+  background: white;
+  border-radius: 16px;
+  border: 1px solid #e2e8f0;
+  padding: 1.25rem 1.5rem;
+  box-shadow: 0 1px 3px rgba(0,0,0,0.05);
+  transition: box-shadow 0.2s;
+}
+.req-card:hover { box-shadow: 0 4px 12px rgba(0,0,0,0.08); }
+
+.req-top {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 1rem;
+  margin-bottom: 0.75rem;
+}
+
+.req-food-info {
+  display: flex;
+  align-items: center;
+  gap: 0.9rem;
+}
+
+.req-food-img {
+  width: 60px; height: 60px;
+  object-fit: cover; border-radius: 10px;
+  border: 1px solid #e2e8f0; flex-shrink: 0;
+}
+.req-food-img-placeholder {
+  width: 60px; height: 60px; border-radius: 10px;
+  background: #f1f5f9; display: flex; align-items: center;
+  justify-content: center; font-size: 1.8rem; flex-shrink: 0;
+}
+
+.req-food-info h3 {
+  font-family: 'Sora', sans-serif;
+  font-size: 1rem; font-weight: 700; color: #0f172a; margin-bottom: 0.25rem;
+}
+
+.req-status {
+  padding: 0.3rem 0.75rem; border-radius: 999px;
+  font-size: 0.8rem; font-weight: 700; white-space: nowrap;
+  text-transform: capitalize; flex-shrink: 0;
+}
+
+.req-details { border-top: 1px solid #f1f5f9; padding-top: 0.75rem; display: flex; flex-direction: column; gap: 0.3rem; }
+.req-meta { color: #64748b; font-size: 0.85rem; }
+.req-message {
+  color: #475569; font-size: 0.9rem; font-style: italic;
+  background: #f8fafc; border-radius: 8px; padding: 0.5rem 0.75rem; margin-top: 0.25rem;
+}
+.req-time { color: #94a3b8; font-size: 0.8rem; }
+
+.req-actions {
+  display: flex; gap: 0.75rem;
+  margin-top: 1rem; padding-top: 0.75rem;
+  border-top: 1px solid #f1f5f9;
+}
+
+.btn-accept {
+  flex: 1; background: #f0fdf4; color: #15803d; border: 1.5px solid #bbf7d0;
+  border-radius: 10px; padding: 0.6rem; font-weight: 600; cursor: pointer;
+  font-family: 'DM Sans', sans-serif; font-size: 0.9rem; transition: background 0.2s;
+}
+.btn-accept:hover { background: #dcfce7; }
+
+.btn-reject {
+  flex: 1; background: #fef2f2; color: #dc2626; border: 1.5px solid #fecaca;
+  border-radius: 10px; padding: 0.6rem; font-weight: 600; cursor: pointer;
+  font-family: 'DM Sans', sans-serif; font-size: 0.9rem; transition: background 0.2s;
+}
+.btn-reject:hover { background: #fee2e2; }
